@@ -17,10 +17,10 @@ Use individual variants (`idea-counsel-visionaries`, `idea-counsel-contrarians`,
 digraph idea_counsel {
   rankdir=TB;
   "Receive problem statement" -> "Sharpening step (≤2 questions)";
-  "Sharpening step (≤2 questions)" -> "Present all 6 panels";
+  "Sharpening step (≤2 questions)" -> "Present all 7 panels";
   "Present all 7 panels" -> "Ask: add, remove, adjust?";
   "Ask: add, remove, adjust?" -> "Dispatch all 7 in parallel (run_in_background)";
-  "Dispatch all 6 in parallel (run_in_background)" -> "As each completes: surface headline insight";
+  "Dispatch all 7 in parallel (run_in_background)" -> "As each completes: surface headline insight";
   "As each completes: surface headline insight" -> "All done?";
   "All done?" -> "As each completes: surface headline insight" [label="no"];
   "All done?" -> "Compile synthesis" [label="yes"];
