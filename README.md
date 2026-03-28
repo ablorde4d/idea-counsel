@@ -2,7 +2,7 @@
 
 Think through hard problems before committing to an approach. Dispatches 7 expert panels in parallel — each responding in character from a distinct lens — then synthesizes convergence, divergence, and a ranked set of approaches.
 
-Built for [Claude Code](https://claude.ai/code).
+Counsel and council both appropriate!
 
 ---
 
