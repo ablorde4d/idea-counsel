@@ -106,3 +106,11 @@ Before dispatch, you're shown the full panel list and asked: *"Add, remove, or a
 This skill was built on the observation that the most useful signal comes from **cross-disciplinary convergence**. A recommendation from product craft alone is easy to rationalize around. The same recommendation from product craft, contrarians, and outsiders pointing the same direction — that's harder to ignore.
 
 The engineers panel is positioned as a **feasibility check, not a design review**. It runs in parallel with the others and assesses constraints on the problem, not on a specific direction. In the synthesis, engineer-flagged constraints are explicitly reconciled against approaches the other panels proposed.
+
+---
+
+## Credits
+
+This skill was inspired by the review-squad plugin by the great team at 2389 Research!
+
+https://skills.2389.ai/plugins/review-squad/
